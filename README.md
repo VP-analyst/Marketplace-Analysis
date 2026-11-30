@@ -19,5 +19,5 @@
 
 ## Структура
 
-- [`notebooks/main.ipynb`](notebooks/main.ipynb) — полный анализ
+- [`main.ipynb`](main.ipynb) — полный анализ
 - [`report.md`](report.md) — выводы и рекомендации
