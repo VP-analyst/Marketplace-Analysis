@@ -20,4 +20,4 @@
 ## Структура
 
 - [`notebooks/main.ipynb`](notebooks/main.ipynb) — полный анализ
-- [`report.md`](notebooks/report.ipynb) — выводы и рекомендации
+- [`report.md`](report.md) — выводы и рекомендации
